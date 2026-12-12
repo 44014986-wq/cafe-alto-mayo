@@ -1,13 +1,70 @@
-html
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Café Alto Mayo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #faf6f1;
+      color: #2b2118;
+    }
+    .logo {
+      display: inline-block;
+      padding: 10px 16px;
+      background: #5c3a21;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 8px;
+      animation: moverLogo 3s ease-in-out infinite alternate;
+    }
+    @keyframes moverLogo {
+      from { transform: translateX(0); }
+      to { transform: translateX(40px); }
+    }
+    .btn-wa {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 18px;
+      background: #1f7a44;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-top: 16px;
+    }
+  </style>
 </head>
 <body>
-  <h1>Café Alto Mayo</h1>
-  <p>Nombre: SERGIO MENOR MARRUFO</p>
-  <p>Fecha: 10/12/2026</p>
+  <div class="logo">Café Alto Mayo</div>
+  <h1>Café de especialidad</h1>
+
+  <h2>Carta</h2>
+  <ul>
+    <li>Americano — S/ 8.00</li>
+    <li>Capuccino — S/ 11.00</li>
+    <li>Cold brew — S/ 12.00</li>
+    <li>Torta de zanahoria — S/ 10.00</li>
+  </ul>
+
+  <a class="btn-wa" href="https://wa.me">
+    Pedir por WhatsApp
+  </a>
+
+  <h2>Nuestro café</h2>
+  <!-- Paso 1 (antes): cambia por el nombre de la foto original de tu celular -->
+  <img src="foto-original.jpg">
+
+  <!-- Paso 2 (después): reemplaza la línea de arriba por esta -->
+  <!-- <img src="cafe.webp" width="800" height="600" alt="Taza de café servido en Café Alto Mayo"> -->
 </body>
 </html>
