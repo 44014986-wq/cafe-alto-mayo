@@ -14,17 +14,25 @@
       color: #2b2118;
     }
     .logo {
-      display: inline-block;
-      padding: 10px 16px;
-      background: #5c3a21;
-      color: #fff;
+      font-size: 24px;
       font-weight: bold;
-      border-radius: 8px;
-      animation: moverLogo 3s ease-in-out infinite alternate;
+      color: #6f4e37;
+      animation: aparece 1.2s ease-out both;
     }
-    @keyframes moverLogo {
-      from { transform: translateX(0); }
-      to { transform: translateX(40px); }
+    @keyframes aparece {
+      from {
+        opacity: 0;
+        transform: translateY(-30px) scale(.8);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .logo {
+        animation: none;
+      }
     }
     .btn-wa {
       display: inline-block;
@@ -59,8 +67,11 @@
   <a class="btn-wa" href="https://wa.me" target="_blank" rel="noopener noreferrer">
     Pedir por WhatsApp
   </a>
+
   <h2>Nuestro café</h2>
-  <img src="cafe.webp" width="800" height="600" alt="Taza de Café Alto Mayo">
+  <img src="cafe.webp" width="800" height="600" alt="Taza de café servido en Café Alto Mayo">
+</body>
+</html>
 
   <h2>Nuestro café</h2>
   <img src="cafe.webp" width="800" height="600" alt="Taza de café servido en Café Alto Mayo">
